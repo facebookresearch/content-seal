@@ -6,7 +6,7 @@
 
 ### State-of-the-Art Invisible Watermarking
 
-[![Website](https://img.shields.io/badge/Website-Visit-blue)](https://facebookresearch.github.io/meta-seal)
+[![Website](https://img.shields.io/badge/Website-Visit-blue)](https://facebookresearch.github.io/content-seal)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 **[Visit the Content Seal Website →](https://facebookresearch.github.io/content-seal)**
